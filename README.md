@@ -56,3 +56,4 @@ These skills are essential for maintaining clean project history, coordinating w
 ## Notes
 
 This repository is a starting point for practicing Git version control. If you want, I can also add a step-by-step exercise file or initialize the repository for you.
+Collaborative note: this branch simulates teamwork and review.
