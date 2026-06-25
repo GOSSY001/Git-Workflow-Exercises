@@ -1,0 +1,2 @@
+This is the introductory text for the feature branch.
+It demonstrates how to add, stage, and commit a new file.
